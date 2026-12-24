@@ -55,8 +55,8 @@ indexmap = { version = "2.13.1", features = ["serde"] }
 indicatif = "0.18"
 indoc = "2.0.8"
 insta = "1.48.0"
-itertools = "0.15.0"
-jsonschema = { version = "0.59.0", default-features = false }
+itertools = "0.16.0"
+jsonschema = { version = "0.61.2", default-features = false }
 line-index = "0.1.2"
 memchr = "2.8.0"
 owo-colors = "4.3.0"
@@ -73,7 +73,7 @@ tar = "0.4.46"
 tempfile = "3"
 terminal-link = "0.1.0"
 thiserror = "2.0.18"
-tikv-jemallocator = "0.7"
+tikv-jemallocator = "0.8"
 tokio = { version = "1.52.2", features = ["io-std", "macros", "rt-multi-thread"] }
 tower-lsp-server = "0.23"
 tracing = "0.1.44"
@@ -86,7 +86,7 @@ tree-sitter-powershell = { package = "woodruffw-trough-tree-sitter-powershell", 
 tree-sitter-yaml = "0.7.2"
 typomania = { version = "0.2.0", default-features = false }
 url = { version = "2.5.8", features = ["serde"] }
-walkdir = "2.5.0"
+walkdir = "3.1.1"
 yaml_serde = "0.10"
 
 [workspace.lints.clippy]
